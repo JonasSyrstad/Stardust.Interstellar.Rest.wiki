@@ -1,0 +1,1 @@
+![Stardust](http://stardustframework.wdfiles.com/local--files/blog%3A_start/logo_smal.png)
